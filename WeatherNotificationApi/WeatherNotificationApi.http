@@ -1,0 +1,6 @@
+@WeatherNotificationApi_HostAddress = http://localhost:5062
+
+GET {{WeatherNotificationApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
